@@ -6,6 +6,20 @@ Site institucional, loja virtual e painel de administração da **MTS Informáti
 
 **Site no ar:** https://www.mtsinforj.com.br/ · **Portfólio do autor:** https://tsmarcio.github.io/powerbi-portfolio/
 
+## 🛠️ Ferramentas
+- Cloudflare Pages e Workers
+- Banco de dados na nuvem
+- Mercado Pago Checkout Pro
+- E-mail transacional com domínio verificado
+- GitHub
+
+## 💻 Linguagens usadas
+- HTML
+- CSS
+- JavaScript
+
+Exemplo demonstrativo: [`exemplo/demonstracao.html`](exemplo/demonstracao.html) — não é o código original (privado).
+
 ## O problema
 
 O site vivia em plataformas fechadas de terceiros: cada ajuste esbarrava no limite do fornecedor, faltavam loja com estoque, carrinho e pagamento, e o dono não tinha controle sobre código, dados e publicação. Pedidos, clientes e conteúdo ficavam dispersos.
@@ -22,10 +36,6 @@ Independência digital completa, sem perder o que já funcionava — inclusive o
 - **Cupons e orçamentos:** nota de serviço, comprovante de venda e orçamento com validade, envio por WhatsApp/e-mail, link seguro, impressão/PDF e baixa de estoque uma única vez.
 - **Anúncios em marketplaces:** preparação de anúncio para 13 e-commerces, um produto e um canal por vez, com tudo pronto para copiar e controle de link, status e venda.
 - **Confiança:** avaliações, depoimentos conferíveis e clientes com anos de atendimento, sem inflar a relação com instituições.
-
-## Tecnologias
-
-HTML, CSS e JavaScript · Cloudflare Pages e Workers · banco de dados na nuvem · Mercado Pago Checkout Pro · e-mail transacional com domínio verificado · GitHub com histórico e retorno a qualquer versão · design responsivo pensado primeiro para o uso real do dono e do cliente.
 
 ## Arquitetura
 

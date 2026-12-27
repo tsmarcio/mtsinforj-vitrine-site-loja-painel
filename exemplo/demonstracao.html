@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Exemplo demonstrativo — não é o código original (privado)</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #111;
+    color: #f5f5f5;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+    padding: 24px;
+  }
+  .aviso {
+    background: #ffc61a;
+    color: #111;
+    font-weight: bold;
+    text-align: center;
+    border-radius: 8px;
+    padding: 10px 16px;
+    max-width: 420px;
+  }
+  .cartao {
+    background: #1c1c1c;
+    border: 1px solid #333;
+    border-radius: 12px;
+    padding: 20px;
+    width: 100%;
+    max-width: 420px;
+    text-align: center;
+  }
+  .foto {
+    background: #2a2a2a;
+    border-radius: 8px;
+    height: 180px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 56px;
+    margin-bottom: 16px;
+  }
+  .nome { font-size: 20px; font-weight: bold; margin-bottom: 6px; }
+  .descricao { color: #bbb; font-size: 14px; margin-bottom: 12px; }
+  .preco { font-size: 26px; font-weight: bold; color: #ffc61a; margin-bottom: 4px; }
+  .parcelas { color: #bbb; font-size: 13px; margin-bottom: 16px; }
+  .estoque { font-size: 13px; margin-bottom: 16px; }
+  button {
+    background: #ffc61a;
+    color: #111;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    padding: 12px 20px;
+    width: 100%;
+    cursor: pointer;
+  }
+  button:disabled { background: #555; color: #ccc; cursor: not-allowed; }
+  .mensagem { min-height: 20px; margin-top: 12px; font-size: 14px; }
+</style>
+</head>
+<body>
+
+<p class="aviso">Exemplo demonstrativo — não é o código original (privado).<br>
+Produto e valores fictícios, só para mostrar HTML, CSS e JavaScript.</p>
+
+<div class="cartao">
+  <div class="foto" aria-hidden="true">🖥️</div>
+  <p class="nome">Produto Fictício de Exemplo</p>
+  <p class="descricao">Cartão de produto de demonstração, igual ao tipo de
+  componente usado em uma loja virtual.</p>
+  <p class="preco" id="preco">R$ 0,00</p>
+  <p class="parcelas" id="parcelas"></p>
+  <p class="estoque" id="estoque"></p>
+  <button id="comprar" type="button">Comprar</button>
+  <p class="mensagem" id="mensagem" role="status"></p>
+</div>
+
+<script>
+  // Dados fictícios, só para a demonstração.
+  const produto = { nome: "Produto Fictício de Exemplo", preco: 299.90, estoque: 3 };
+
+  const formatar = (valor) =>
+    valor.toLocaleString("pt-BR", { style: "currency", currency: "BRL" });
+
+  const precoEl = document.getElementById("preco");
+  const parcelasEl = document.getElementById("parcelas");
+  const estoqueEl = document.getElementById("estoque");
+  const botao = document.getElementById("comprar");
+  const mensagem = document.getElementById("mensagem");
+
+  function desenhar() {
+    precoEl.textContent = formatar(produto.preco);
+    parcelasEl.textContent = "ou 12x de " + formatar(produto.preco / 12);
+    if (produto.estoque > 0) {
+      estoqueEl.textContent = "Em estoque: " + produto.estoque + " unidade(s)";
+      botao.disabled = false;
+      botao.textContent = "Comprar";
+    } else {
+      estoqueEl.textContent = "Produto esgotado";
+      botao.disabled = true;
+      botao.textContent = "Esgotado";
+    }
+  }
+
+  botao.addEventListener("click", () => {
+    if (produto.estoque <= 0) return;
+    produto.estoque -= 1; // baixa de estoque fictícia, só na tela
+    mensagem.textContent = "✅ Item adicionado ao carrinho (demonstração).";
+    desenhar();
+  });
+
+  desenhar();
+</script>
+</body>
+</html>
