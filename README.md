@@ -12,6 +12,7 @@ Site institucional, loja virtual e painel de administração da **MTS Informáti
 - Mercado Pago Checkout Pro
 - E-mail transacional com domínio verificado
 - GitHub
+- GitHub Actions (monitoramento)
 
 ## 💻 Linguagens usadas
 - HTML
@@ -35,7 +36,19 @@ Independência digital completa, sem perder o que já funcionava — inclusive o
 - **Painel de administração:** produtos, pedidos, carrosséis, clientes, avisos, relatórios, cupons/orçamentos e anúncios em e-commerces — 12 itens por página, guias centralizadas do mesmo tamanho, computador e celular sem rolagem horizontal.
 - **Cupons e orçamentos:** nota de serviço, comprovante de venda e orçamento com validade, envio por WhatsApp/e-mail, link seguro, impressão/PDF e baixa de estoque uma única vez.
 - **Anúncios em marketplaces:** preparação de anúncio para 13 e-commerces, um produto e um canal por vez, com tudo pronto para copiar e controle de link, status e venda.
+- **Monitoramento automático:** verificação diária de disponibilidade do site, com registro histórico privado e guia Status no painel.
 - **Confiança:** avaliações, depoimentos conferíveis e clientes com anos de atendimento, sem inflar a relação com instituições.
+
+## 📡 Monitoramento automático do site
+
+Sistema no ar precisa de vigia — e aqui ele é automático:
+
+- **Verificação diária automática** de disponibilidade do site, sem depender de alguém lembrar de testar.
+- **Registro histórico privado** de cada verificação, guardado fora da vitrine pública: o recrutador vê a habilidade, não o diário da operação.
+- **Guia Status dentro do painel de administração**, só para o responsável logado: cartões de Site, Loja e Painel com sinal verde/vermelho, tempo de resposta de cada um e horário da última verificação.
+- **Botão "Testar agora"** para verificar na hora, com o resultado entrando no histórico paginado do painel.
+
+É a mesma disciplina de operação crítica aplicada a um negócio próprio: saber se está no ar, quanto tempo levou para responder e ter o histórico para provar.
 
 ## Arquitetura
 
