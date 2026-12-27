@@ -48,6 +48,10 @@ Sistema no ar precisa de vigia — e aqui ele é automático:
 - **Guia Status dentro do painel de administração**, só para o responsável logado: cartões de Site, Loja e Painel com sinal verde/vermelho, tempo de resposta de cada um e horário da última verificação.
 - **Botão "Testar agora"** para verificar na hora, com o resultado entrando no histórico paginado do painel.
 
+![Guia Status no painel de administração — Site, Loja e Painel com sinal verde/vermelho e tempo de resposta](imagens/painel-status.png)
+
+*Tela da guia Status no painel (acesso restrito ao responsável). O histórico detalhado fica privado; aqui aparece só a evidência da ferramenta.*
+
 É a mesma disciplina de operação crítica aplicada a um negócio próprio: saber se está no ar, quanto tempo levou para responder e ter o histórico para provar.
 
 ## Arquitetura
